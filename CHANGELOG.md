@@ -1,5 +1,9 @@
 # ManicTime Plugin Changelog
 
+## [Unreleased]
+
+Sends the file path only to a ManicTime of the same OS user, and encrypts it. Needs ManicTime 2027.1 or later.
+
 ## [1.2.1] - 2024-04-12
 
 Changed Compatibility Range and icon
