@@ -1,6 +1,7 @@
 [versions]
 # libraries
 annotations = "24.0.1"
+junit = "4.13.2"
 
 # plugins
 kotlin = "1.9.10"
@@ -11,6 +12,7 @@ kover = "0.7.3"
 
 [libraries]
 annotations = { group = "org.jetbrains", name = "annotations", version.ref = "annotations" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
 
 [plugins]
 changelog = { id = "org.jetbrains.changelog", version.ref = "changelog" }
